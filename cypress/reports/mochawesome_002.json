@@ -1,0 +1,124 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-11-14T02:35:22.426Z",
+    "end": "2026-11-14T02:35:24.288Z",
+    "duration": 1862,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "acb57654-11b9-4123-8e38-21c00ea4aab4",
+      "title": "",
+      "fullFile": "cypress\\e2e\\search.cy.js",
+      "file": "cypress\\e2e\\search.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "9319b94a-4f40-42de-93d5-0189694b8d0d",
+          "title": "Tìm kiếm sản phẩm",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "AT-05: Tìm kiếm sản phẩm hợp lệ",
+              "fullTitle": "Tìm kiếm sản phẩm AT-05: Tìm kiếm sản phẩm hợp lệ",
+              "timedOut": null,
+              "duration": 1009,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_SearchPage.default.search(data.valid);\ncy.url().should(\"include\", \"product/search\");\n_SearchPage.default.resultItems().should(\"have.length.greaterThan\", 0);\n_SearchPage.default.resultItems().first().should(\"contain.text\", data.valid);",
+              "err": {},
+              "uuid": "2d57ba9c-3543-41e6-aa66-25e0ec83e32f",
+              "parentUUID": "9319b94a-4f40-42de-93d5-0189694b8d0d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "AT-06: Tìm kiếm từ khóa không tồn tại",
+              "fullTitle": "Tìm kiếm sản phẩm AT-06: Tìm kiếm từ khóa không tồn tại",
+              "timedOut": null,
+              "duration": 819,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_SearchPage.default.search(data.invalid);\ncy.contains(\"There is no product that matches the search criteria\").should(\"be.visible\");\n_SearchPage.default.resultItems().should(\"not.exist\");",
+              "err": {},
+              "uuid": "543cf076-fd77-4053-9180-d88da6f4c8e5",
+              "parentUUID": "9319b94a-4f40-42de-93d5-0189694b8d0d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "2d57ba9c-3543-41e6-aa66-25e0ec83e32f",
+            "543cf076-fd77-4053-9180-d88da6f4c8e5"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1828,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "8.1.1"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-11-14T03:36:25.127Z",
+    "end": "2026-11-14T03:36:29.770Z",
+    "duration": 4643,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "7238aa78-e921-4a77-8516-76f009bd865a",
+      "title": "",
+      "fullFile": "cypress\\e2e\\ngoc\\register.cy.js",
+      "file": "cypress\\e2e\\ngoc\\register.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c71e54b1-7276-4312-a9b2-2265f4f728fc",
+          "title": "Đăng ký tài khoản",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "AT-03: Đăng ký tài khoản mới với email timestamp",
+              "fullTitle": "Đăng ký tài khoản AT-03: Đăng ký tài khoản mới với email timestamp",
+              "timedOut": null,
+              "duration": 1823,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_RegisterPage.default.register(user);\ncy.url().should(\"include\", \"account/success\");\ncy.contains(\"Your Account Has Been Created\").should(\"be.visible\");",
+              "err": {},
+              "uuid": "ab9ab938-e3f1-4f08-9025-68804709412f",
+              "parentUUID": "c71e54b1-7276-4312-a9b2-2265f4f728fc",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "AT-04: Đăng ký email đã tồn tại",
+              "fullTitle": "Đăng ký tài khoản AT-04: Đăng ký email đã tồn tại",
+              "timedOut": null,
+              "duration": 2778,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_RegisterPage.default.register(user);\ncy.url().should(\"include\", \"account/success\");\ncy.clearCookies();\n_RegisterPage.default.register(user);\ncy.contains(\"E-Mail Address is already registered\").should(\"be.visible\");\ncy.url().should(\"not.include\", \"account/success\");",
+              "err": {},
+              "uuid": "4d99f1ce-2277-4ac0-b5cb-822a28f47973",
+              "parentUUID": "c71e54b1-7276-4312-a9b2-2265f4f728fc",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "ab9ab938-e3f1-4f08-9025-68804709412f",
+            "4d99f1ce-2277-4ac0-b5cb-822a28f47973"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 4601,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "8.1.1"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
