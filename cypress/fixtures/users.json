@@ -1,0 +1,8 @@
+{
+  "newUser": {
+    "firstName": "Ngoc",
+    "lastName": "Tran",
+    "password": "Test@12345"
+  },
+  "wrongPassword": "WrongPass@999"
+}
