@@ -24,9 +24,8 @@ Dự án kiểm thử tự động (Automation Testing) cho hệ thống OpenCar
 *   `cypress/fixtures/`: Chứa dữ liệu test (users.json, search.json...).
 *   `cypress/support/`: Các cấu hình dùng chung của Cypress.
 *   `cypress/final-report/`: Chứa file báo cáo HTML Mochawesome sau khi chạy test.
-*   `docs/`: Chứa tài liệu dự án (Test Plan, Test Cases, JMeter Report...).
-*   `bug-reports/`: Nơi lưu trữ các bằng chứng lỗi (nếu có).
-
+*   `docs/`: Chứa 4 thư mục con (Test Plan, Test Cases, Execution Results, Presentation).
+*   `bug-reports/`: Chứa bằng chứng lỗi (evidence) và file xuất báo cáo (exports).
 ## 🚀 Hướng dẫn chạy dự án
 1. Cài đặt thư viện: `npm install`
 2. Chạy test: `npx cypress open`
