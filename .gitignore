@@ -2,3 +2,5 @@ node_modules/
 cypress/reports/
 cypress/screenshots/
 cypress/videos/
+cypress/final-report/
+cypress/merged.json
