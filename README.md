@@ -4,10 +4,10 @@
 Dự án kiểm thử tự động (Automation Testing) cho hệ thống OpenCart Demo Store, sử dụng framework **Cypress** kết hợp mô hình **Page Object Model (POM)**.
 
 ## 👥 Thành viên nhóm
-*   Nguyễn Như Minh Đức (Test Lead)
+*   Trần Thị Bảo Ngọc (Test Lead & Scrum Master | Automation Engineer)
+*   Nguyễn Như Minh Đức (Non-functional Test Engineer)
 *   Phạm Thị Luyến (Test Analyst)
 *   Huỳnh Thị Hải (Test Analyst)
-*   Trần Thị Bảo Ngọc (Automation Engineer)
 *   Trần Thị Khánh Ly (Automation Engineer)
 
 ## 🛠 Công nghệ sử dụng
@@ -15,12 +15,17 @@ Dự án kiểm thử tự động (Automation Testing) cho hệ thống OpenCar
 *   **Framework:** Cypress
 *   **Report:** Mochawesome
 *   **Quản lý mã nguồn:** Git & GitHub
+*   **Môi trường test:** XAMPP (Local - OpenCart 4.1.0.4) & Trình duyệt Web
 
 ## 📂 Cấu trúc thư mục
-*   `cypress/e2e/`: Chứa các file script test (AT-01 đến AT-12).
-*   `cypress/pages/`: Chứa các Page Objects (LoginPage, CartPage...).
+*   `cypress/e2e/ngoc/`: Chứa các script test AT-01 đến AT-06 (Đăng nhập, Đăng ký, Tìm kiếm).
+*   `cypress/e2e/ly/`: Chứa các script test AT-07 đến AT-12 (Sắp xếp, Giỏ hàng, Checkout).
+*   `cypress/pages/`: Chứa các Page Objects (LoginPage, CartPage...) theo mô hình POM.
 *   `cypress/fixtures/`: Chứa dữ liệu test (users.json, search.json...).
-*   `cypress/support/`: Các cấu hình dùng chung.
+*   `cypress/support/`: Các cấu hình dùng chung của Cypress.
+*   `cypress/final-report/`: Chứa file báo cáo HTML Mochawesome sau khi chạy test.
+*   `docs/`: Chứa tài liệu dự án (Test Plan, Test Cases, JMeter Report...).
+*   `bug-reports/`: Nơi lưu trữ các bằng chứng lỗi (nếu có).
 
 ## 🚀 Hướng dẫn chạy dự án
 1. Cài đặt thư viện: `npm install`
