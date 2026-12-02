@@ -15,7 +15,7 @@ Dự án kiểm thử tự động (Automation Testing) cho hệ thống OpenCar
 *   **Framework:** Cypress
 *   **Report:** Mochawesome
 *   **Quản lý mã nguồn:** Git & GitHub
-*   **Môi trường test:** XAMPP (Local - OpenCart 4.1.0.4) & Trình duyệt Web
+*   **Môi trường test:** XAMPP (Local - OpenCart 4.1.0.4)
 
 ## 📂 Cấu trúc thư mục
 *   `cypress/e2e/ngoc/`: Chứa các script test AT-01 đến AT-06 (Đăng nhập, Đăng ký, Tìm kiếm).
