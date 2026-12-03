@@ -1,7 +1,7 @@
 import RegisterPage from "../../pages/RegisterPage";
 import LoginPage from "../../pages/LoginPage";
 
-describe("Đăng nhập", () => {
+describe("User Login", () => {
   let user;
   let wrongPassword;
 
@@ -20,13 +20,13 @@ describe("Đăng nhập", () => {
     cy.clearLocalStorage();
   });
 
-  it("AT-01: Đăng nhập hợp lệ", () => {
+  it("AT-01: Valid login", () => {
     LoginPage.login(user.email, user.password);
     cy.url().should("include", "account/account");
     cy.contains("My Account").should("be.visible");
   });
 
-  it("AT-02: Đăng nhập sai mật khẩu", () => {
+  it("AT-02: Login with wrong password", () => {
     LoginPage.login(user.email, wrongPassword);
     cy.contains("Warning").should("be.visible");
     cy.url().should("not.include", "customer_token");

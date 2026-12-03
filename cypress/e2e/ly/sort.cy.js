@@ -1,11 +1,11 @@
 import CategoryPage from "../../pages/CategoryPage";
 
-describe("Sắp xếp sản phẩm", () => {
+describe("Product Sorting", () => {
   beforeEach(() => {
     CategoryPage.visit();
   });
 
-  it("AT-07: Sắp xếp sản phẩm theo giá tăng dần", () => {
+  it("AT-07: Sort products by price", () => {
     CategoryPage.sortBy("Price (Low > High)");
     cy.url().should("include", "sort=p.price").and("include", "order=ASC");
     CategoryPage.getPrices().then((prices) => {
