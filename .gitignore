@@ -4,3 +4,5 @@ cypress/screenshots/
 cypress/videos/
 cypress/final-report/
 cypress/merged.json
+/Mochawesome_Report_AT01-12.html
+/final-report/
