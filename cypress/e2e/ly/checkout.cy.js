@@ -3,7 +3,7 @@ import CheckoutPage from "../../pages/CheckoutPage";
 
 const IPHONE_ID = 40;
 
-describe("Thanh toán dạng Guest", () => {
+describe("Guest Checkout", () => {
   beforeEach(() => {
     cy.clearCookies(); // giỏ hàng luôn rỗng khi bắt đầu
     ProductPage.addProductToCart(IPHONE_ID);
@@ -11,7 +11,7 @@ describe("Thanh toán dạng Guest", () => {
     CheckoutPage.chooseGuest();
   });
 
-  it("AT-11: Checkout thiếu trường bắt buộc", () => {
+  it("AT-11: Checkout with missing required fields", () => {
     CheckoutPage.continueGuest(); // bấm Continue khi chưa nhập gì
     cy.get("#input-firstname").should("have.class", "is-invalid");
     cy.get("#input-lastname").should("have.class", "is-invalid");
@@ -20,7 +20,7 @@ describe("Thanh toán dạng Guest", () => {
     cy.url().should("not.include", "checkout/success");
   });
 
-  it("AT-12: Checkout thành công dạng Guest", () => {
+  it("AT-12: Successful Guest checkout", () => {
     const guest = {
       firstName: "Ly",
       lastName: "Tran",
@@ -39,7 +39,9 @@ describe("Thanh toán dạng Guest", () => {
     CheckoutPage.confirmOrder();
 
     cy.url({ timeout: 20000 }).should("include", "checkout/success");
-    cy.contains("Your order has been placed!", { timeout: 20000 }).should("be.visible");
+    cy.contains("Your order has been placed!", { timeout: 20000 }).should(
+      "be.visible",
+    );
     cy.screenshot("AT-12_order_success"); // ảnh nộp bài
   });
 });

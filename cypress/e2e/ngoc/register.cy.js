@@ -1,6 +1,6 @@
 import RegisterPage from "../../pages/RegisterPage";
 
-describe("Đăng ký tài khoản", () => {
+describe("Account Registration", () => {
   let user;
 
   beforeEach(() => {
@@ -13,13 +13,13 @@ describe("Đăng ký tài khoản", () => {
     });
   });
 
-  it("AT-03: Đăng ký tài khoản mới với email timestamp", () => {
+  it("AT-03: Register a new account (timestamp email)", () => {
     RegisterPage.register(user);
     cy.url().should("include", "account/success");
     cy.contains("Your Account Has Been Created").should("be.visible");
   });
 
-  it("AT-04: Đăng ký email đã tồn tại", () => {
+  it("AT-04: Register with an existing email", () => {
     RegisterPage.register(user);
     cy.url().should("include", "account/success");
     cy.clearCookies();
